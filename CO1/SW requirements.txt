@@ -1,0 +1,7 @@
+Git, 
+Java,
+setting up Eclipse IDE,
+Spring Boot STS, 
+MySQL/PostgreSQL, 
+VS Code IDE, 
+Node.js. 
