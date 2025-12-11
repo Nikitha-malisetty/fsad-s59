@@ -1,0 +1,13 @@
+Basic commands in git:
+config
+
+branch:
+merge
+delete
+status
+list
+unset
+pull
+push
+
+
